@@ -12,6 +12,10 @@ app.listen(PORT, () => {
     console.log(`Server berjalan di http://localhost:${PORT}`);
 });
 
-//Routes
+//Routes user
 const userRoutes = require('./routes/user.routes');
 app.use('/api/users', userRoutes);
+
+//Routes product
+const productRoutes = require('./routes/product.routes');
+app.use('/api/product', productRoutes);
